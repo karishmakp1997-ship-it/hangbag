@@ -1,0 +1,75 @@
+{
+  "banners": [
+    {
+      "id": 1,
+      "img": "images/q1 (18).jpg",
+      "title": "New Arrival Bag"
+    },
+    {
+      "id": 2,
+      "img": "images/q1 (10).jpg",
+      "title": "Trending Bag"
+    },
+    {
+      "id": 3,
+      "img": "images/q1 (7).jpg",
+      "title": "Best Selling Bag"
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "name": "Gucci duffle bag",
+      "price": 960,
+      "oldPrice": 1160,
+      "rating": 3,
+      "reviews": 65,
+      "img": "images/brown.jpg"
+    },
+    {
+      "id": 2,
+      "name": "Bulu Leather Bag",
+      "price": 1120,
+      "oldPrice": 1160,
+      "rating": 5,
+      "reviews": 65,
+      "img": "images/blue.jpeg"
+    },
+    {
+      "id": 3,
+      "name": "Black Leather Bag",
+      "price": 960,
+      "oldPrice": 1160,
+      "rating": 4,
+      "reviews": 65,
+      "img": "images/q1 (1).jpeg"
+    },
+    {
+      "id": 4,
+      "name": "Gucci duffle bag",
+      "price": 2020,
+      "oldPrice": 2160,
+      "rating": 2,
+      "reviews": 65,
+      "img": "images/q1 (2).jpeg"
+    },
+    {
+      "id": 5,
+      "name": "Pink Leather Bag",
+      "price": 560,
+      "oldPrice": 1160,
+      "rating": 5,
+      "reviews": 65,
+      "img": "images/q1 (4).jpg"
+    },
+    {
+      "id": 6,
+      "name": "Black Leather Bag",
+      "price": 890,
+      "oldPrice": 1160,
+      "rating": 3,
+      "reviews": 65,
+      "img": "images/q1 (6).jpg"
+    }
+  ]
+}

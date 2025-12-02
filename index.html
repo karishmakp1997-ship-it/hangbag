@@ -1,0 +1,590 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HandBag-Website</title>
+    <link rel="stylesheet" href="index.css" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous" />
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Martel:wght@200;300;400;600;700;800;900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Quicksand:wght@300..700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg bg-warning">
+        <div class="container-fluid">
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <a class="navbar-brand fw-bold text-white fs-1 mx-5" href="#"><em>LUXE</em></a>
+            <form class="d-flex position-relative">
+                <input class="form-control" type="search" placeholder="Search bags..." id="searchInput">
+                <div id="suggestions" class="search-suggestions"></div>
+            </form>
+
+            <div class="collapse navbar-collapse justify-content-center" id="navMenu">
+                <ul class="navbar-nav center-nav mx-5">
+                    <li class="nav-item"><a class="nav-link me-5" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link me-4" href="shop.html">Shop</a></li>
+                    <li class="nav-item"><a class="nav-link me-4" href="about.html">About Us</a></li>
+                    <li class="nav-item"><a class="nav-link me-4" href="product.html">Our Products</a></li>
+                    <li class="nav-item"><a class="nav-link me-4" href="contact.html">Contact Us</a></li>
+                </ul>
+            </div>
+            <div class="icons d-flex me-5">
+                <button class="btn" id="navProfileBtn" type="button">
+                    <img src="images/profile.png" class="me-5 mt-2" alt="" style="height: 35px;"> </button>
+                <button class="btn position-relative" id="navCartBtn" type="button">
+                    <i class='bx bxs-cart-alt fs-2 mt-3 text-dark'></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+
+    <!-- HERO SECTION -->
+    <section class="hero container-fluid">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-6 lh-lg">
+                    <h1 class="fw-semibold my-3 mx-5 pop-text">
+                        Clean And Elegant <br> Handbags Cherishing <br> Designs !
+                    </h1> <br> <br>
+                    <p class="mt-3 fw-semibold mx-5 fs-5">
+                        Discover our curated collection of handcrafted <br> luxury handbags,
+                        where Italian craftsmanship <br> meets contemporary design.
+                    </p>
+                    <h5 class="mt-4 fw-bold mx-5">Sale Up to 20% Off</h5>
+
+                   <a href="shop.html"> <button class="btn btn-warning mx-5 text-white my-5  mt-3 px-4 py-2 fw-bold"
+                        style="border-radius: 0 15px 0 15px;">
+                        Shop Now →
+                    </button></a>
+                </div>
+
+                <div class="col-md-6">
+                    <div class="slider-wrapper">
+                        <img class="slider-img img1 " src="images/q1(14).png">
+                        <img class="slider-img img2  diamond-cut" src="images/q1 (2).jpeg">
+                        <img class="slider-img img3 img3-shape" src="images/q1 (17).jpg">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="container py-5">
+        <div class="row text-center mb-5">
+            <div class="col-md-4 border-end">
+                <h4 class="fw-bold">Strong Material</h4>
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore
+                    et dolore magna aliqua.</p>
+            </div>
+            <div class="col-md-4 border-end">
+                <h4 class="fw-bold">Absolute Modern</h4>
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore
+                    et dolore magna aliqua.</p>
+            </div>
+            <div class="col-md-4">
+                <h4 class="fw-bold">Wind Proof Material</h4>
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore
+                    et dolore magna aliqua.</p>
+            </div>
+        </div>
+
+        <!-- Section Headings -->
+        <p class="text-dark text-center fs-4">New Collections</p>
+        <h2 class="section-title">TRENDING PRODUCTS</h2>
+        <div class="row text-center mt-4">
+            <div class="col-md-4">
+                <p class="category-title">NEW ARRIVAL</p>
+            </div>
+            <div class="col-md-4">
+                <p class="category-title">TRENDING PRODUCT</p>
+            </div>
+            <div class="col-md-4">
+                <p class="category-title">BEST SELLING</p>
+            </div>
+        </div>
+        <div class="row mt-3" id="bannerRow">
+        </div>
+    </div>
+
+
+    <div class="container text-center ">
+        <h2 class="fw-bold"><u>Shop By Categories</u></h2>
+        <p>Lorem ipsum dolor sit amet consectetur <br> adipisicing elit.</p>
+        <div class="d-flex gap-3">
+            <img src="images/s2.png" class="img-fluid my-5  w-25 rounded-4" style="height: 350px; margin-left:150px;">
+            <img src="images/q88.png" class="rounded-4" style="height: 430px;">
+            <img src="images/q1 (17).jpg" class="img-fluid my-5  w-25 rounded-4" style="height: 350px;">
+        </div>
+    </div>
+
+    <!-- list of products -->
+    <div class="container py-5">
+        <div class="row g-4" id="product-list"></div>
+    </div>
+
+    <div class="text-center">
+        <h2 class="fw-bold"><u>Our Available Products</u></h2>
+    </div>
+
+    <div class="container py-5">
+        <div class="row g-4" id="productRow"></div>
+    </div>
+
+    <div class="cart-backdrop" id="cartBackdrop"></div>
+
+    <!-- Slide Cart Panel -->
+    <aside class="cart-panel" id="cartPanel">
+        <div class="cart-header d-flex justify-content-between align-items-center">
+            <h5 class="mb-0">Your Shopping Cart</h5>
+            <button class="btn btn-sm btn-link text-dark cart-close" id="cartClose">
+                <i class="bi bi-x-lg"></i>
+            </button>
+        </div>
+
+        <div class="cart-body" id="cartItems">
+        </div>
+
+        <div class="cart-footer">
+            <div class="d-flex justify-content-between mb-1">
+                <span class="fw-semibold">Total</span>
+                <span class="fw-semibold" id="cartTotal">$0.00</span>
+            </div>
+            <p class="small text-success mb-3" id="cartSaveText">
+                You save $0.00 on this order.
+            </p>
+            <button class="btn btn-lg text-white fw-bold bg-secondary w-100 proceed-btn" id="checkoutBtn">
+                Proceed to Checkout
+            </button>
+        </div>
+    </aside>
+
+    <div class="text-center">
+        <a href="product.html"> <button class=" bg-dark text-white px-5 fw-semibold py-2 rounded-3">View
+                All</button>
+        </a>
+    </div>
+
+    <div class="container-fluid position-relative py-5 mt-5">
+        <img src="images/banner.jpeg" class="w-100" alt="banner" style="height: 70vh;">
+        <div class="position-absolute top-50 start-50 translate-middle text-white text-center">
+            <h1><u>BEST ONE OF BRANDS</u></h1>
+            <p>Lorem ipsum dolor sit amet consectetur <br> adipisicing elit. Asperiores
+                quae nihil maiores perspiciatis <br> illo earatione rem sapiente.</p>
+            <a href="shop.html"> <button class="submit-btn bg-warning px-4 text-white fw-semibold py-2"
+                    style="border-radius: 0 15px 0 15px;">Shop Now -></button>
+            </a>
+        </div>
+    </div>
+
+    <section class="py-5">
+        <div class="container">
+            <h2 class="text-center fw-bold mb-5"> <u>Testimonials</u> </h2>
+            <div class="row g-4 justify-content-center my-5">
+
+                <div class="col-md-4">
+                    <div class="testimonial-card bg-white p-4 position-relative">
+                        <img src="images/a1 (1).png"
+                            class="rounded-circle position-absolute top-0 start-50 translate-middle border border-3 border-white"
+                            alt="">
+                        <div class="mt-4 pt-2">
+                            <h6 class="fw-semibold mb-1">Shruthi Meharaj</h6>
+                            <p class="mb-1 text-warning">★★★★★</p>
+                            <p class="small mb-0">
+                                Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum
+                                has been the industry's standard dummy text.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="testimonial-card bg-white p-4 position-relative">
+                        <img src="images/a1 (2).png"
+                            class="rounded-circle position-absolute top-0 start-50 translate-middle border border-3 border-white"
+                            alt="">
+                        <div class="mt-4 pt-2">
+                            <h6 class="fw-semibold mb-1">Leena Mathan</h6>
+                            <p class="mb-1 text-warning">★★★★★</p>
+                            <p class="small mb-0">
+                                Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum
+                                has been the industry's standard dummy text.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="testimonial-card bg-white p-4 position-relative">
+                        <img src="images/a1 (3).png"
+                            class="rounded-circle position-absolute top-0 start-50 translate-middle border border-3 border-white"
+                            alt="">
+                        <div class="mt-4 pt-2">
+                            <h6 class="fw-semibold mb-1">Nilam Agarwal</h6>
+                            <p class="mb-1 text-warning">★★★★★</p>
+                            <p class="small mb-0">
+                                Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum
+                                has been the industry's standard dummy text.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- SUBSCRIBE BANNER -->
+    <div class="container">
+        <div class="row g-0 align-items-center rounded-4 overflow-hidden shadow-sm"
+            style="background-color: rgb(240, 243, 242);">
+            <div class="col-md-5">
+                <img src="images/q1 (5).jpg" class="img-fluid h-75 w-100" style="object-fit:cover;" alt="">
+            </div>
+            <div class="col-md-7">
+                <div class="p-4 p-md-5 text-center">
+                    <h3 class="fw-bold mb-2">Get special offers,</h3>
+                    <h3 class="fw-bold mb-4">Subscribing to our Bags</h3>
+                    <div class="position-relative mx-auto" style="max-width:420px;">
+                        <input type="email" class="form-control py-3 rounded-4 sub-input"
+                            placeholder="Enter your email">
+                        <button class="btn btn-warning fw-semibold sub-btn">Subscribe</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ABOUT US -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row g-4 align-items-center">
+                <div class="col-md-5">
+                    <img src="images/q1 (2).jpeg" class="about-img" style="height:400px;">
+                </div>
+                <div class="col-md-7 text-center">
+                    <h2 class="fw-bold mb-5 ">About Us</h2>
+                    <p class="lh-lg">
+                        She started with an out-of-home business but with her resilience to achieve more; Baggit became
+                        an industry leader. With a strong belief in Quality Bags for Quality People, she built this
+                        niche showcasing her designs of quirky non-leather handbags.
+                        Her zeal to inspire is reflected in her book Bag It all, where she has shared her journey from
+                        the Art of Failing to Doing Business with Love. These collections celebrate craftsmanship,
+                        style, and everyday elegance.
+                    </p>
+                    <p id="moreText" class="d-none">
+                        Her zeal to inspire is reflected in her book Bag It all, where she has shared her journey from
+                        the Art of Failing to Doing Business with Love. These collections celebrate craftsmanship,
+                        style, and everyday elegance.
+                    </p>
+                    <button id="viewMoreBtn" class="btn btn-dark px-4 mt-2">View More</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer-bg pt-5">
+        <div class="container pb-4">
+            <div class="row gy-4">
+                <div class="col-md-4">
+                    <h2 class="fw-bold text-warning mb-3"><em>LUXE</em></h2>
+                    <p class="small mb-4">
+                        Discover our curated collection of handcrafted luxury handbags, where Italian craftsmanship
+                        meets contemporary design.
+                    </p>
+                    <div class="d-flex gap-3">
+                        <a href="#"
+                            class="btn btn-light rounded-3 p-2 d-flex align-items-center justify-content-center">
+                            <i class='bx bxl-facebook'></i> </a>
+                        <a href="#"
+                            class="btn btn-light rounded-3 p-2 d-flex align-items-center justify-content-center">
+                            <i class='bx bxl-instagram'></i> </a>
+                        <a href="#"
+                            class="btn btn-light rounded-3 p-2 d-flex align-items-center justify-content-center">
+                            <i class='bx bxl-twitter'></i> </a>
+                        <a href="#"
+                            class="btn btn-light rounded-3 p-2 d-flex align-items-center justify-content-center">
+                            <i class='bx bxl-linkedin'></i> </a>
+                    </div>
+                </div>
+
+                <div class="col-md-2">
+                    <h6 class="fw-semibold mb-3">About us</h6>
+                    <ul class="list-unstyled small">
+                        <li>Shop</li>
+                        <li>Our Product</li>
+                        <li>Contact us</li>
+                    </ul>
+                </div>
+
+                <div class="col-md-3">
+                    <h6 class="fw-semibold mb-3">Support</h6>
+                    <ul class="list-unstyled small">
+                        <li>Knowledge base</li>
+                        <li>Live chat</li>
+                        <li>Base</li>
+                    </ul>
+                </div>
+
+                <div class="col-md-3">
+                    <h6 class="fw-semibold mb-3">More</h6>
+                    <ul class="list-unstyled small">
+                        <li>Our team</li>
+                        <li>Leadership</li>
+                        <li>Privacy Policy</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom text-center text-white-50 py-3">
+            <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-2">
+                <span>© 2024 by Luxe. All rights reserved.</span>
+                <span>Terms &amp; Conditions &nbsp; | &nbsp; Privacy Policy</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- /viewmore -->
+    <script>
+        const btn = document.getElementById('viewMoreBtn');
+        const more = document.getElementById('moreText');
+        btn.addEventListener('click', () => {
+            more.classList.toggle('d-none');
+            btn.textContent = more.classList.contains('d-none') ? 'View More' : 'View Less';
+        });
+    </script>
+
+
+    <!-- CHECKOUT MULTI-STEP MODAL -->
+    <div class="modal fade" id="checkoutModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content border-0 rounded-4">
+                <div class="modal-header border-0 pb-0">
+                    <span class="fw-bold text-uppercase small ms-2">LUXE</span>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+
+                <div class="modal-body px-4 px-md-5 pb-4">
+
+                    <!-- STEPS HEADER -->
+                    <div class="d-flex justify-content-center align-items-center mb-3 small">
+                        <span id="stepShipping" class="fw-semibold">Shipping</span>
+                        <span class="mx-2">○</span>
+                        <span id="stepDelivery" class="text-muted">Delivery</span>
+                        <span class="mx-2">○</span>
+                        <span id="stepPayment" class="text-muted">Payment</span>
+                    </div>
+
+                    <div class="bg-secondary-subtle text-center small py-2 mb-3">
+                        Extra Discount Available at Payment Step
+                    </div>
+
+                    <!-- STEP 1: SHIPPING -->
+                    <div id="step1" class="checkout-step">
+                        <div class="mb-3 d-flex align-items-center gap-2">
+                            <i class="bi bi-cart3"></i>
+                            <span class="fw-semibold small">Order Summary</span>
+                        </div>
+
+                        <label class="small mb-1">Gift Card / Discount code</label>
+                        <div class="d-flex mb-4 gap-2">
+                            <input type="text" class="form-control" disabled value="Apply discount at Payment step">
+                            <button class="btn btn-secondary" disabled>Apply</button>
+                        </div>
+
+                        <h6 class="mb-3">Contact Details</h6>
+                        <div class="row g-3 mb-3">
+                            <div class="col-md-6">
+                                <label class="small mb-1">First Name</label>
+                                <input type="text" class="form-control">
+                            </div>
+                            <div class="col-md-6">
+                                <label class="small mb-1">Last Name</label>
+                                <input type="text" class="form-control">
+                            </div>
+                        </div>
+                        <div class="mb-3">
+                            <label class="small mb-1">Email</label>
+                            <input type="email" class="form-control">
+                        </div>
+                        <div class="row g-2 mb-4">
+                            <div class="col-md-4">
+                                <label class="small mb-1">Phone</label>
+                                <select class="form-select">
+                                    <option>+91</option>
+                                </select>
+                            </div>
+                            <div class="col-md-8">
+                                <label class="small mb-1 d-none d-md-block">&nbsp;</label>
+                                <input type="text" class="form-control" placeholder="Phone Number">
+                            </div>
+                        </div>
+
+                        <button class="btn w-100 text-white" style="background:#766d68" id="btnToDelivery">
+                            Continue →
+                        </button>
+                    </div>
+
+                    <!-- STEP 2: DELIVERY -->
+                    <div id="step2" class="checkout-step d-none">
+                        <div class="mb-3 d-flex align-items-center gap-2">
+                            <i class="bi bi-cart3"></i>
+                            <span class="fw-semibold small">Order Summary</span>
+                        </div>
+
+                        <label class="small mb-1">Gift Card / Discount code</label>
+                        <div class="d-flex mb-4 gap-2">
+                            <input type="text" class="form-control" disabled value="Apply discount at Payment step">
+                            <button class="btn btn-secondary" disabled>Apply</button>
+                        </div>
+
+                        <h6 class="mb-3">Delivery Options</h6>
+                        <div class="form-check mb-2">
+                            <input class="form-check-input" type="radio" name="deliveryOpt" checked>
+                            <label class="form-check-label small">
+                                Standard 5–7 Business Days <span class="ms-2 text-success">FREE</span>
+                            </label>
+                        </div>
+                        <div class="form-check mb-2">
+                            <input class="form-check-input" type="radio" name="deliveryOpt">
+                            <label class="form-check-label small">
+                                2 – 4 Business Days <span class="ms-2">+ $5</span>
+                            </label>
+                        </div>
+                        <div class="form-check mb-4">
+                            <input class="form-check-input" type="radio" name="deliveryOpt">
+                            <label class="form-check-label small">
+                                Same day delivery <span class="ms-2">+ $15</span>
+                            </label>
+                        </div>
+
+                        <button class="btn w-100 text-white" style="background:#766d68" id="btnToPayment">
+                            Continue →
+                        </button>
+                    </div>
+
+                    <!-- STEP 3: PAYMENT -->
+                    <div id="step3" class="checkout-step d-none">
+                        <div class="mb-3 d-flex align-items-center gap-2">
+                            <i class="bi bi-cart3"></i>
+                            <span class="fw-semibold small">Order Summary</span>
+                        </div>
+
+                        <label class="small mb-1">Gift Card / Discount code</label>
+                        <div class="d-flex mb-2 gap-2">
+                            <input type="text" class="form-control" id="couponInput"
+                                placeholder="Gift Card / Discount code">
+                            <button class="btn btn-secondary" id="applyCouponBtn">Apply</button>
+                        </div>
+                        <small id="couponMsg" class="text-success d-block mb-3"></small>
+
+                        <h6 class="mb-3">Payment Methods</h6>
+                        <div class="form-check mb-2">
+                            <input class="form-check-input" type="radio" name="payOpt" checked>
+                            <label class="form-check-label small">
+                                Pay on Delivery
+                            </label>
+                        </div>
+                        <div class="form-check mb-3">
+                            <input class="form-check-input" type="radio" name="payOpt">
+                            <label class="form-check-label small">
+                                Credit/Debit Cards
+                            </label>
+                        </div>
+
+                        <input type="text" class="form-control mb-3" placeholder="Card Number">
+
+                        <button class="btn w-100 text-white" style="background:#766d68" id="btnPayNow">
+                            Pay <span id="payAmountText">0.00</span>
+                        </button>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- SIGN IN / SIGN UP MODAL -->
+    <div class="modal fade" id="authModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content border-0 rounded-4">
+                <div class="modal-header border-0 pb-0">
+                    <h5 class="modal-title fw-bold mx-auto" id="authTitle">Sign Up</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+
+                <div class="modal-body px-5 pb-4">
+                    <!-- alert -->
+                    <div id="authAlert" class="alert alert-danger py-2 d-none small mb-3"></div>
+
+                    <!-- email -->
+                    <div class="mb-3">
+                        <input type="email" class="form-control" id="authEmail" placeholder="Email">
+                    </div>
+                    <!-- password -->
+                    <div class="mb-3">
+                        <input type="password" class="form-control" id="authPassword" placeholder="Password">
+                    </div>
+
+                    <!-- terms for signup -->
+                    <div class="form-check mb-3" id="termsRow">
+                        <input class="form-check-input" type="checkbox" id="authTerms">
+                        <label class="form-check-label small" for="authTerms">
+                            I understood the <a href="#">terms &amp; policy</a>.
+                        </label>
+                    </div>
+
+                    <button class="btn w-100 mb-3" id="authPrimaryBtn" disabled>
+                        Create Account
+                    </button>
+
+                    <div class="text-center small text-muted mb-3">
+                        <span>────────</span> <span class="mx-2">OR</span> <span>────────</span>
+                    </div>
+
+                    <button class="btn btn-outline-secondary w-100 mb-3" type="button">
+                        <img src="https://www.svgrepo.com/show/475656/google-color.svg" alt="" style="width:18px"
+                            class="me-2">
+                        Sign in with Google
+                    </button>
+
+                    <div class="text-center small">
+                        <span id="toggleText">Already have an account?</span>
+                        <button type="button" class="btn btn-link p-0 ms-1" id="toggleModeBtn">
+                            Log in
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <div id="cartBackdrop" class="cart-backdrop"></div>
+    <div id="cartPanel" class="cart-panel">
+        <button id="cartClose" class="cart-close">&times;</button>
+        <div id="cartItems"></div>
+        <p id="cartTotal"></p>
+        <p id="cartSaveText"></p>
+        <button id="checkoutBtn">Proceed to Checkout</button>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <script src="product.js"></script>
+
+</body>
+
+</html>
